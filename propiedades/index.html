@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="es-PA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Propiedades en venta y alquiler en Panamá | SpotOne Realty</title>
+<meta name="description" content="Apartamentos y casas en venta y alquiler en Ciudad de Panamá (Santa María, Coco del Mar, San Francisco), casa de campo en Coronado y locales comerciales. Corredor PN-1240.">
+<link rel="canonical" href="https://www.spotonerealty.com/propiedades/">
+<link rel="alternate" hreflang="es-PA" href="https://www.spotonerealty.com/propiedades/">
+<link rel="alternate" hreflang="en" href="https://www.spotonerealty.com/properties/">
+<link rel="alternate" hreflang="x-default" href="https://www.spotonerealty.com/propiedades/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_PA">
+<meta property="og:site_name" content="SpotOne Realty">
+<meta property="og:title" content="Propiedades en venta y alquiler en Panamá | SpotOne Realty">
+<meta property="og:description" content="Apartamentos y casas en venta y alquiler en Ciudad de Panamá (Santa María, Coco del Mar, San Francisco), casa de campo en Coronado y locales comerciales. Corredor PN-1240.">
+<meta property="og:url" content="https://www.spotonerealty.com/propiedades/">
+<meta property="og:image" content="https://www.spotonerealty.com/the-colonial-santa-maria/img/01-unidad-balcon-vista-hipodromo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.spotonerealty.com/the-colonial-santa-maria/img/01-unidad-balcon-vista-hipodromo.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;1,6..72,300&family=Hanken+Grotesk:wght@300;500&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/hanken.woff2" crossorigin fetchpriority="low">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/newsreader.woff2" crossorigin fetchpriority="low">
+<link rel="stylesheet" href="/css/spotone.css?v=48">
+<style>
+@font-face{font-family:'Newsreader';src:url(/fonts/newsreader.woff2) format('woff2');font-weight:300 500;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url(/fonts/hanken.woff2) format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+h1,h2,h3,.cifra,.stat,.card-fig,.num,.precio{font-family:'Newsreader',Georgia,serif}
+.hero--ivory>.wrap{padding-bottom:0}
+/* N20-36 · índice de propiedades: misma pieza que el inicio (R17 v1.4) más la
+   gramática Coronado: valor en el titular, precio grande y una limitación dicha. */
+.propiedades .g3{align-items:stretch;row-gap:var(--gap-body)}
+.propiedades .card{color:var(--ink);text-decoration:none}
+.propiedades .card .ph{margin:0 0 var(--s5)}
+.propiedades .card .label{display:block;margin:0 0 var(--s2);color:var(--muted)}
+.propiedades .card h3{margin:0 0 var(--s2);color:var(--ink)}
+.propiedades .card .precio{display:block;margin:0 0 var(--s3);font-weight:500;font-size:var(--fs-h3);line-height:var(--lh-h3);color:var(--ink);font-variant-numeric:lining-nums}
+.propiedades .card .dato{display:block;margin:0;color:var(--muted)}
+.propiedades .card .limite{display:block;margin:var(--s2) 0 0;color:var(--ink)}
+.propiedades .card .out{margin-top:auto;padding-top:var(--s4);padding-bottom:4px;align-self:flex-start;color:var(--ink)}
+.propiedades a.card:hover .out,.propiedades a.card:focus-visible .out{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.label{font-family:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif;font-size:var(--fs-label);line-height:var(--lh-label);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);max-width:none}
+.perfiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--gutter)}
+.perfiles a{display:block;padding:var(--s4) 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:var(--fs-lead);line-height:var(--lh-lead);font-weight:300}
+.perfiles a::after{content:" →"}
+.perfiles a:hover{color:var(--muted)}
+.empresas{margin-top:var(--gap-body)}
+.propiedades .card[hidden],section.propiedades[hidden],.filtros-sec[hidden],.filtros-vacio[hidden]{display:none!important}
+.filtros-sec{padding:var(--s6) 0 0}
+/* Filtros como texto subrayado (regla 11): la apariencia la da .filtros del sistema. */
+.pfiltros{display:flex;flex-wrap:wrap;gap:var(--s4) 56px;align-items:flex-start}
+.pfiltros fieldset{border:0;margin:0;padding:0;min-width:0;min-inline-size:0;max-width:100%}
+.pfiltros legend{padding:0;margin:0 0 4px}
+.pfiltros .filtros{margin:0;gap:0 24px}
+.filtros-n{margin:var(--s4) 0 0;color:var(--muted)}
+.filtros-vacio{padding:var(--s6) 0 0}
+.filtros-vacio p{margin:0 0 var(--s4);max-width:var(--measure)}
+@media(max-width:860px){.pfiltros{flex-direction:column;gap:var(--s3)}.pfiltros fieldset{width:100%}.pfiltros .filtros{gap:0 20px}}
+@media(max-width:860px){
+  .propiedades .g3{row-gap:var(--s7)}
+  .perfiles{grid-template-columns:minmax(0,1fr)}
+  .perfiles a{min-height:44px}
+}
+/* 23-nov · móvil: los tres grupos de filtros ocupan menos alto */
+@media(max-width:860px){.pfiltros{gap:4px}.pfiltros legend{margin:0}}
+/* 23-nov · arquitectura del catálogo: solo la operación a la vista; tipo y zona en un desplegable armado con el inventario real */
+.pfiltros{display:block}
+.pfiltros .f-op{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
+.pfiltros .f-op legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pfiltros details.mas{margin-top:4px}
+.pfiltros details.mas>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-family:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.pfiltros details.mas>summary::-webkit-details-marker{display:none}
+.pfiltros details.mas>summary::after{content:"+";font-weight:500}
+.pfiltros details.mas[open]>summary::after{content:"−"}
+.pfiltros details.mas .mas-in{display:flex;flex-wrap:wrap;gap:8px 48px;padding:8px 0 4px}
+.filtros-sec{padding-bottom:0}
+.filtros button[hidden],.mas fieldset[hidden]{display:none!important}
+#venta .sec-head[hidden]{display:none}
+.filtros-sec ~ section.propiedades{padding-top:56px}
+@media(max-width:860px){.filtros-sec ~ section.propiedades{padding-top:32px}}
+.filtros-n{margin-top:8px}
+@media(max-width:860px){.pfiltros details.mas .mas-in{flex-direction:column;gap:4px}}
+/* 23-nov · PROPUESTA (excepción a la regla 11, pendiente de aprobación de Darío): la operación como control segmentado
+   rectangular; «Filtrar» como control secundario que despliega Tipo y Zona. Solo en el catálogo; Criterio sigue con filtros de texto. */
+.pfiltros{position:relative}
+.pfiltros .f-op .filtros{gap:0;display:flex}
+.pfiltros .f-op .filtros button{min-height:46px;padding:0 20px;border:1px solid rgba(26,26,24,.30);background:var(--paper,#F8F7F3);color:var(--ink);font-size:15px;font-weight:500;text-decoration:none;justify-content:center}
+.pfiltros .f-op .filtros button + button{margin-left:-1px}
+.pfiltros .f-op .filtros button:hover{border-color:var(--ink);position:relative;z-index:1}
+.pfiltros .f-op .filtros button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--ivory);text-decoration:none;font-weight:500;position:relative;z-index:2}
+.pfiltros details.mas{margin:0}
+.pfiltros details.mas>summary{position:absolute;right:0;top:0;min-height:46px;padding:0 18px;border:1px solid rgba(26,26,24,.30);text-decoration:none;gap:10px;background:transparent}
+.pfiltros details.mas>summary:hover{border-color:var(--ink)}
+.pfiltros details.mas>summary::after{content:"+"}
+.pfiltros details.mas[open]>summary{border-color:var(--ink)}
+.pfiltros details.mas .mas-in{margin-top:16px;padding:16px 0 4px;border-top:1px solid var(--line)}
+.pfiltros .limpiar{all:unset;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.hero--ivory + .filtros-sec{padding-top:24px}
+@media(max-width:860px){
+  .hero--ivory + .filtros-sec{padding-top:8px}
+  .pfiltros .f-op .filtros{width:100%}
+  .pfiltros .f-op .filtros button{flex:1 1 0;padding:0 8px}
+  .pfiltros details.mas>summary{position:static;margin-top:12px;width:100%;justify-content:space-between;box-sizing:border-box}
+}
+/* 23-nov · investigación de filtros (Baymard): conteo por opción y filtros activos visibles fuera del panel */
+.filtros button .fcount{margin-left:6px;font-family:inherit;font-size:inherit;font-style:normal;letter-spacing:0;font-weight:400;opacity:.6;font-variant-numeric:lining-nums tabular-nums;color:inherit}
+.filtros button[aria-pressed="true"] .fcount{opacity:.75}
+.filtros-n .activos{color:var(--ink)}
+.filtros-n .quitar{all:unset;cursor:pointer;margin-left:12px;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.filtros-n .quitar:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+
+/* 22-nov noche · «Filtrar» abre un PANEL aparte (no empuja las tarjetas). Escritorio: lateral derecho de 440 px. Móvil: pantalla completa.
+   Dentro: Tipo → Zona → Precio (según operación) → Recámaras (solo residencial), como listas desplegables con conteo. */
+.pfiltros details.mas>summary::after,.pfiltros details.mas[open]>summary::after{content:none!important}
+.pfiltros details.mas .mas-in{position:fixed;top:0;right:0;bottom:0;z-index:1001;width:440px;max-width:100%;margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:0;flex-wrap:nowrap;background:var(--ivory,#F8F6F1);box-shadow:-1px 0 0 var(--line)}
+.mas-fondo{position:fixed;inset:0;z-index:1000;background:rgba(10,15,30,.35)}
+.mas-cab{display:flex;align-items:center;justify-content:space-between;min-height:64px;padding:0 24px;border-bottom:1px solid var(--line)}
+.mas-t{margin:0;font-family:'Newsreader',Georgia,serif;font-size:23px;line-height:28px;color:var(--ink)}
+.mas-x{all:unset;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;color:var(--ink);margin-right:-12px}
+.mas-x:focus-visible{outline:2px solid var(--sky)}
+.mas-cuerpo{flex:1;overflow:auto;padding:8px 24px 24px}
+.campo{display:block;padding:16px 0 0}
+.campo[hidden]{display:none!important}
+.campo-t{display:block;margin-bottom:8px;font-family:'Hanken Grotesk',Arial,sans-serif;font-size:14px;color:var(--muted)}
+.campo select{-webkit-appearance:none;appearance:none;width:100%;min-height:48px;padding:0 40px 0 14px;border:1px solid rgba(26,26,24,.30);border-radius:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231A1A18' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 14px center;font:400 16px 'Hanken Grotesk',Arial,sans-serif;color:var(--ink);cursor:pointer}
+.campo select:focus-visible{outline:2px solid var(--sky);outline-offset:1px}
+.mas-pie{display:flex;align-items:center;gap:24px;padding:16px 24px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.mas-pie .ver-res{flex:1;min-height:48px;border:1px solid var(--navy);background:var(--navy);color:var(--ivory);font:500 15px 'Hanken Grotesk',Arial,sans-serif;cursor:pointer}
+.mas-pie .ver-res:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.mas-pie .limpiar[hidden]{display:none}
+html.filtros-abiertos{overflow:hidden}
+#filtros-n{scroll-margin-top:96px}
+.filtros-n .fq{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 10px;margin:4px 8px 0 0;border:1px solid rgba(26,26,24,.30);color:var(--ink);font-size:14px}
+.filtros-n .fq:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.filtros-n .fq-x{font-size:16px;line-height:1}
+.filtros-n .fq-l{display:block;margin-top:8px}
+@media(max-width:860px){.pfiltros details.mas .mas-in{width:100%}}
+
+/* 23-nov · panel proporcionado: escritorio = popover de 400 px bajo «Filtrar»; móvil = hoja inferior de altura según contenido */
+.pfiltros{position:relative}
+@media(min-width:861px){
+  .pfiltros details.mas .mas-in{position:absolute;top:58px;right:0;bottom:auto;left:auto;width:400px;max-height:none;box-shadow:none;border:1px solid rgba(26,26,24,.30)}
+  .mas-fondo{background:transparent}
+  html.filtros-abiertos{overflow:auto}
+  .mas-cab{min-height:56px;padding:0 20px}.mas-cuerpo{padding:4px 20px 20px;overflow:visible}.mas-pie{padding:16px 20px}
+}
+@media(max-width:860px){
+  .pfiltros details.mas .mas-in{top:auto;left:0;right:0;bottom:0;width:100%;max-height:88vh;box-shadow:none;border-top:1px solid var(--line)}
+}
+</style>
+<script defer src="/js/spotone-analytics.js"></script>
+<style>/* 23-nov · «¿Viste una propiedad en otro lado?»: alternativa secundaria, no compite con las fichas. */#otra{padding:calc(var(--band) * .55) 0;border-top:1px solid var(--line)}#otra .otra-t{font-size:clamp(26px,2.6vw,34px);line-height:1.15}#otra .sec-body{margin-top:0;padding-top:0}#otra .sec-head{margin-bottom:var(--s5)}#otra .plain{margin:0}@media(min-width:561px){#otra .plain .btn{justify-self:start;width:auto}}</style>
+<style>/* 23-nov · filtro rápido «Venta por banco»: condición comercial, no operación; va aparte de Todas/En venta/En alquiler. */.pfiltros .f-banco-w{display:block;margin:0}.pfiltros .f-banco{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1px solid rgba(26,26,24,.30);background:transparent;color:var(--ink);font:500 15px/1 'Hanken Grotesk',Arial,sans-serif;text-decoration:none;cursor:pointer}.pfiltros .f-banco:hover{border-color:var(--navy)}.pfiltros .f-banco::after,.pfiltros .f-banco::before{display:none!important;content:none!important}.pfiltros .f-banco{box-shadow:none!important;background-image:none!important}.pfiltros .f-banco[aria-pressed="true"]{background:var(--navy);color:var(--ivory);border-color:var(--navy);text-decoration:none!important;font-weight:500}@media(min-width:861px){.pfiltros .f-banco-w{position:absolute;top:0;right:95px}}@media(max-width:860px){.pfiltros .f-banco-w{margin-top:12px}.pfiltros .f-banco{width:100%}}</style>
+<style>/* 24-nov · carga por partes (Darío vía TARA): cada sección muestra 6 tarjetas en móvil y 9 en escritorio; el resto sigue en el HTML. */.propiedades .card.mas-oculta{display:none!important}.ver-mas-w{margin-top:40px}.filtros-mini{position:fixed;left:0;right:0;top:var(--hdr-h-sm);z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 24px;height:48px;background:var(--ivory);box-shadow:0 1px 0 var(--line);font:500 14px/1.2 'Hanken Grotesk',Arial,sans-serif;color:var(--muted);transform:translateY(-110%);visibility:hidden;transition:transform .2s ease,visibility .2s}.filtros-mini.ver{transform:none;visibility:visible}.filtros-mini button{min-height:40px;padding:0 14px;border:1px solid rgba(26,26,24,.30);background:transparent;color:var(--ink);font:inherit;cursor:pointer;white-space:nowrap}.filtros-mini span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}@media(min-width:861px){.filtros-mini{display:none}}@media(prefers-reduced-motion:reduce){.filtros-mini{transition:none}}.ver-mas-w .btn{cursor:pointer}.f-banco .fcount{margin-left:6px;opacity:.6;font-variant-numeric:tabular-nums}@media(max-width:860px){.pfiltros{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}.pfiltros .f-op{grid-column:1 / -1}.pfiltros .f-banco-w{margin-top:0!important}.pfiltros .f-banco{white-space:nowrap;padding:0 12px;width:100%}.propiedades .card{scroll-margin-top:130px}.pfiltros .mas>summary{margin-top:0!important}.filtros-sec .filtros-n{margin-top:8px;margin-bottom:0}.ver-mas-w .btn{width:100%;justify-content:center}}</style>
+</head>
+<body class="propiedades-idx">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="hdr-in">
+    <a class="brand" href="/" aria-label="SpotOne Realty — Inicio"><svg class="brand-mark" viewBox="118 118 276 276" aria-hidden="true" focusable="false"><rect x="124.16" y="124.16" width="263.68" height="263.68" fill="none" stroke="currentColor" stroke-width="10"/><circle cx="306.13" cy="300.83" r="17" fill="currentColor"/></svg><span class="brand-text">SpotOne Realty</span></a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="lnk" href="/que-hago/">Qué hago</a><a class="lnk" href="/propiedades/">Propiedades</a><a class="lnk" href="/relocation/">Relocation</a><a class="lnk" href="/criterio/">Criterio</a><a class="lnk" href="/dario/">Dario</a>
+      <a class="cta" href="#contacto">Conversemos</a>
+      <div class="lang"><a href="/propiedades/" class="active" aria-current="true" lang="es">ES</a><span aria-hidden="true">/</span><a href="/properties/" class="" lang="en">EN</a></div>
+      <button class="menu-toggle" id="menuOpen" aria-label="Abrir el menú" aria-expanded="false" aria-controls="mobileMenu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    </nav>
+  </div>
+</header>
+<div class="mm" id="mobileMenu" hidden>
+  <div class="mm-top">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="118 118 276 276" aria-hidden="true" focusable="false"><rect x="124.16" y="124.16" width="263.68" height="263.68" fill="none" stroke="currentColor" stroke-width="10"/><circle cx="306.13" cy="300.83" r="17" fill="currentColor"/></svg><span class="brand-text">SpotOne Realty</span></a>
+    <button class="mm-close" id="menuClose" aria-label="Cerrar el menú">&times;</button>
+  </div>
+  <p class="mm-group">En esta página</p><nav class="mm-sections" aria-label="En esta página"><a href="#venta">Venta</a><a href="#alquiler-residencial">Alquiler residencial</a><a href="#alquiler-comercial">Alquiler comercial</a><a href="#que-buscas">Qué buscas</a><a href="#contacto">Conversemos</a></nav>
+  <p class="mm-group">SpotOne Realty</p>
+  <nav aria-label="Menú"><a href="/">Inicio</a><a href="/que-hago/">Qué hago</a><a href="/propiedades/">Propiedades</a><a href="/relocation/">Relocation</a><a href="/criterio/">Criterio</a><a href="/dario/">Dario</a><a href="#contacto">Conversemos</a></nav>
+  <div class="mm-lang"><a class="mm-lang-btn" href="/properties/" lang="en" hreflang="en" aria-label="View this page in English"><svg class="mm-globo" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>English</a></div>
+  <div class="mm-foot">
+    <a class="btn btn--primary mm-wa" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20vi%20tu%20p%C3%A1gina.%20Te%20cuento%20qu%C3%A9%20busco%20%28web-menu%29." rel="noopener" data-ev="wa-menu"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Escríbeme por WhatsApp</a>
+    <a class="mm-tel" href="tel:+50766758127">+507 6675-8127</a>
+  </div>
+</div>
+
+<main id="main">
+<header class="hero hero--ivory">
+  <div class="wrap sec-head">
+    <p class="idx">Propiedades</p>
+    <h1>Propiedades en venta y alquiler.</h1>
+    <p class="lead">Una selección de las propiedades que represento. Si buscas algo distinto, también puedo revisar otras opciones.</p>
+  </div>
+</header>
+
+<section class="filtros-sec" id="filtros-sec" hidden>
+  <div class="wrap">
+    <div class="pfiltros" id="filtros" role="group" aria-label="Filtrar propiedades"><fieldset class="f-op"><legend class="label">Operación</legend><div class="filtros ops"><button type="button" data-k="op" data-v="" aria-pressed="false">Todas</button><button type="button" data-k="op" data-v="venta" aria-pressed="false">En venta</button><button type="button" data-k="op" data-v="alquiler" aria-pressed="false">En alquiler</button></div></fieldset><div class="filtros f-banco-w"><button type="button" class="f-banco" data-k="banco" aria-pressed="false" title="Propiedades que vende un banco">Venta por banco</button></div><details class="mas"><summary data-base="Filtrar">Filtrar</summary><div class="mas-fondo" aria-hidden="true"></div><div class="mas-in" role="dialog" aria-modal="true" aria-labelledby="mas-t"><div class="mas-cab"><p class="mas-t" id="mas-t">Filtrar propiedades</p><button type="button" class="mas-x" aria-label="Cerrar">×</button></div><div class="mas-cuerpo"><label class="campo" data-g="tipo"><span class="campo-t">Tipo de inmueble</span><select data-k="tipo"><option value="">Todos los tipos</option><option value="apartamento">Apartamento</option><option value="casa">Casa</option><option value="edificio">Edificio</option><option value="local">Local</option><option value="oficina">Oficina</option><option value="terreno">Terreno</option></select></label><label class="campo" data-g="zona"><span class="campo-t">Zona</span><select data-k="zona"><option value="">Todas las zonas</option><option value="santa-maria">Santa María</option><option value="coco-del-mar">Coco del Mar</option><option value="san-francisco">San Francisco</option><option value="bella-vista">Bella Vista</option><option value="costa-del-este">Costa del Este</option><option value="costa-sur">Costa Sur</option><option value="coronado">Coronado</option><option value="ancon">Ancón</option><option value="san-miguelito">San Miguelito</option><option value="condado-del-rey">Condado del Rey</option><option value="las-cumbres">Las Cumbres</option><option value="obarrio">Obarrio</option><option value="farallon">Farallón</option><option value="san-carlos">San Carlos</option><option value="anton">Antón</option></select></label><label class="campo" data-g="precio"><span class="campo-t">Presupuesto máximo</span><select data-k="precio"><option value="">Sin límite</option><option value="300000" data-op="venta">Hasta US$300 mil</option><option value="450000" data-op="venta">Hasta US$450 mil</option><option value="600000" data-op="venta">Hasta US$600 mil</option><option value="1000000" data-op="venta">Hasta US$1 millón</option><option value="1500" data-op="alquiler">Hasta US$1,500 al mes</option><option value="2000" data-op="alquiler">Hasta US$2,000 al mes</option><option value="3000" data-op="alquiler">Hasta US$3,000 al mes</option></select></label><label class="campo" data-g="rec"><span class="campo-t">Recámaras mínimas</span><select data-k="rec"><option value="">Cualquier cantidad</option><option value="1">1 o más</option><option value="2">2 o más</option><option value="3">3 o más</option><option value="4">4 o más</option></select></label></div><div class="mas-pie"><button type="button" class="ver-res">Ver propiedades</button><button type="button" class="limpiar">Limpiar</button></div></div></details></div>
+    <p class="filtros-n label" id="filtros-n" aria-live="polite" data-uno="propiedad" data-varios="propiedades"></p>
+    <div class="filtros-vacio" id="filtros-vacio" hidden><p class="lead">Nada con esos filtros aquí. Dime qué buscas y lo cruzo con todo el mercado de la ciudad.</p><a class="btn btn--primary" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20no%20encontr%C3%A9%20en%20tu%20web%20lo%20que%20busco.%20Te%20cuento%20%28web-prop-filtro%29%3A%20" rel="noopener">Escríbeme qué buscas</a></div>
+  </div>
+</section>
+
+<section class="sec t-warm propiedades" id="venta">
+  <div class="wrap sec-head">
+    <h2>Venta</h2>
+  </div>
+  <div class="wrap sec-body g3">
+    <a class="card" href="/the-colonial-santa-maria/" id="colonial" data-op="venta" data-tipo="apartamento" data-zona="santa-maria" data-verificado="2026-11-20">
+      <span class="ph ph--32" style="background:#999F9F"><picture>
+        <source srcset="/the-colonial-santa-maria/img/01-unidad-balcon-vista-hipodromo-828.webp 828w, /the-colonial-santa-maria/img/01-unidad-balcon-vista-hipodromo.webp 1448w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/the-colonial-santa-maria/img/01-unidad-balcon-vista-hipodromo.jpg" width="1448" height="1086" alt="Balcón de piso alto con vista al hipódromo y la ciudad, en PH The Colonial, Santa María" loading="lazy" decoding="async" style="object-position:50% 60%">
+      </picture></span>
+      <span class="label">En venta · PH The Colonial, Santa María</span>
+      <h3>Para estrenar, en piso alto y con vista abierta</h3>
+      <span class="precio">US$579,800</span>
+      <span class="dato">190&nbsp;m² · 3&nbsp;recámaras · 3.5&nbsp;baños · 3&nbsp;estacionamientos · piso alto</span>
+      <span class="limite">Se entrega sin amoblar.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/the-reserve-santa-maria/" id="thereserve" data-op="venta" data-tipo="apartamento" data-zona="santa-maria" data-verificado="2026-11-24">
+      <span class="ph ph--32" style="background:#7E9AAE"><picture>
+        <source srcset="/the-reserve-santa-maria/img/01-vista-golf-lago-ciudad-828.webp 828w, /the-reserve-santa-maria/img/01-vista-golf-lago-ciudad.webp 1448w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/the-reserve-santa-maria/img/01-vista-golf-lago-ciudad.jpg" width="1448" height="1086" alt="Vista desde el balcón al campo de golf, el lago y la ciudad, en PH The Reserve, Santa María" loading="lazy" decoding="async" style="object-position:50% 70%">
+      </picture></span>
+      <span class="label">En venta · PH The Reserve, Santa María Golf</span>
+      <h3>Frente al golf y al lago, con sala familiar</h3>
+      <span class="precio">US$730,000</span>
+      <span class="dato">246&nbsp;m² según plano · 3&nbsp;recámaras con baño · 3.5&nbsp;baños + servicio · 2&nbsp;estacionamientos · 3&nbsp;balcones</span>
+      <span class="limite">Se entrega sin muebles, con línea blanca.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/coronado-las-fincas/" id="coronado" data-op="venta" data-tipo="casa" data-zona="coronado" data-verificado="2026-11-17">
+      <span class="ph ph--32" style="background:#758571"><picture>
+        <source srcset="/coronado-las-fincas/img/01-fachada-con-camino-de-piedra-828.webp 828w, /coronado-las-fincas/img/01-fachada-con-camino-de-piedra.webp 1280w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/coronado-las-fincas/img/01-fachada-con-camino-de-piedra.jpg" width="1280" height="964" alt="Casa de teja y piedra vista desde el jardín, en Las Fincas, Coronado" loading="lazy" decoding="async" style="object-position:50% 55%">
+      </picture></span>
+      <span class="label">En venta · Las Fincas, Coronado · Interior y playa</span>
+      <h3>Casi una hectárea en Las Fincas, Coronado, con casa y piscina</h3>
+      <span class="precio">US$400,000</span>
+      <span class="dato">238&nbsp;m² cerrados y 496&nbsp;m² bajo techo en terreno de 9,870&nbsp;m² · 4&nbsp;recámaras · 3.5&nbsp;baños + cuarto y baño de servicio · 2&nbsp;estacionamientos · piscina</span>
+      <span class="limite">No está frente al mar. Se llega por calle de tierra.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/casa-playa-farallon/" id="farallon" data-op="venta" data-tipo="casa" data-zona="farallon" data-verificado="2026-11-25">
+      <span class="ph ph--32" style="background:#6F7A5E"><picture>
+        <source srcset="/casa-playa-farallon/img/01-casa-entre-el-jardin-828.webp 828w, /casa-playa-farallon/img/01-casa-entre-el-jardin.webp 1280w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/casa-playa-farallon/img/01-casa-entre-el-jardin.jpg" width="1280" height="857" alt="Casa de dos plantas con techo de teja entre jardines tropicales, en Farallón" loading="lazy" decoding="async" style="object-position:50% 50%">
+      </picture></span>
+      <span class="label">En venta · Playa Blanca La Antigua, Farallón</span>
+      <h3>A 25 m de la playa, casa de dos plantas entre jardines</h3>
+      <span class="precio">US$725,000</span>
+      <span class="dato">380&nbsp;m² en terreno de 1,850&nbsp;m² · 5&nbsp;recámaras con baño · 5&nbsp;estacionamientos · amueblada</span>
+      <span class="limite">En segunda línea: no está frente al mar.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20terreno%20en%20venta%20en%20Quintas%20Sol%20y%20Mar%2C%20R%C3%ADo%20Hato%20%28web-prop-quintassolymar%29." rel="noopener" id="quintassolymar" data-op="venta" data-tipo="terreno" data-zona="anton" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/quintas-sol-y-mar-rio-hato-828.webp 828w, /images/propiedades/quintas-sol-y-mar-rio-hato.webp 1372w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/quintas-sol-y-mar-rio-hato.jpg" width="1372" height="1146" alt="Vista aérea del terreno con césped, palmeras y un árbol grande, entre casas del proyecto Quintas Sol y Mar, Río Hato" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · Quintas Sol y Mar, Río Hato</span>
+      <h3>A unos 140&nbsp;m de la playa · dos fincas independientes</h3>
+      <span class="precio">US$420,000</span>
+      <span class="dato">3,231.97&nbsp;m² inscritos en dos fincas · topografía mayormente plana · proyecto con garita, calle privada y acceso privado a la playa</span>
+      <span class="limite">Lote sin construir. Tiene acueducto, luz y teléfono; no tiene alcantarillado sanitario.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="/edificio-el-carmen/" id="carmen" data-op="venta" data-tipo="edificio" data-zona="bella-vista" data-verificado="2026-11-21">
+      <span class="ph ph--32" style="background:#8A8F8A"><picture>
+        <source srcset="/edificio-el-carmen/img/01-fachada-calle-828.webp 828w, /edificio-el-carmen/img/01-fachada-calle.webp 1448w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/edificio-el-carmen/img/01-fachada-calle.jpg" width="1448" height="966" alt="Fachada del edificio de cuatro niveles sobre la Avenida Ramón Arias, El Carmen" loading="lazy" decoding="async" style="object-position:50% 55%">
+      </picture></span>
+      <span class="label">En venta · El Carmen, Bella Vista</span>
+      <h3>Edificio mixto en El Carmen</h3>
+      <span class="precio">US$1,300,000</span>
+      <span class="dato">1,809&nbsp;m² de construcción en terreno de 914&nbsp;m² · 4&nbsp;niveles · 2&nbsp;locales y 6&nbsp;unidades</span>
+      <span class="limite">Necesita remodelación integral.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20Victory%20Sport%2C%20Coco%20del%20Mar%20%28web-prop-victorysport%29." rel="noopener" id="victorysport" data-op="venta" data-tipo="apartamento" data-zona="coco-del-mar" data-verificado="2026-11-21">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/victory-sport-coco-del-mar-660.webp 660w, /images/propiedades/victory-sport-coco-del-mar-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/victory-sport-coco-del-mar.jpg" width="1320" height="880" alt="Terraza privada con pérgola, sala exterior y comedor, y vista a la ciudad, en PH Victory Sport, Coco del Mar" loading="lazy" decoding="async" style="object-position:50% 55%"></picture></span>
+      <span class="label">En venta · PH Victory Sport, Coco del Mar</span>
+      <h3>Terraza privada de 35&nbsp;m²</h3>
+      <span class="precio">US$450,000</span>
+      <span class="dato">110&nbsp;m² interiores + 35&nbsp;m² de terraza · 2&nbsp;recámaras · 2&nbsp;baños + cuarto y baño de servicio · 2&nbsp;estacionamientos</span>
+      <span class="limite">Se vende sin muebles, con línea blanca. La foto muestra la terraza amoblada.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="/casa-diablo/" id="diablo" data-op="venta" data-tipo="casa" data-zona="ancon" data-verificado="2026-11-14">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casa-diablo-terreno-660.webp 660w, /images/propiedades/casa-diablo-terreno-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casa-diablo-terreno.jpg" width="1320" height="880" alt="Casa de dos plantas en Diablo, Ancón, vista desde el jardín posterior del terreno de 995 m²" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · Diablo, Ancón</span>
+      <h3>Casi 1,000&nbsp;m² en Diablo · 3 recámaras en suite y doble altura</h3>
+      <span class="precio">US$550,000</span>
+      <span class="dato">322&nbsp;m² de construcción en terreno de 995&nbsp;m² · 3&nbsp;recámaras · 3.5&nbsp;baños + cuarto y baño de servicio</span>
+      <span class="limite">Hoy se usa como oficina. Acabados de la remodelación de 2008.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/casa-el-doral/" id="eldoral" data-op="venta" data-tipo="casa" data-zona="costa-sur" data-verificado="2026-11-19">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casa-el-doral-costa-sur-660.webp 660w, /images/propiedades/casa-el-doral-costa-sur-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casa-el-doral-costa-sur.jpg" width="1320" height="880" alt="Fachada de la casa de dos plantas con techo de teja, en El Doral, Costa Sur" loading="lazy" decoding="async" style="object-position:50% 55%"></picture></span>
+      <span class="label">En venta · El Doral, Costa Sur</span>
+      <h3>Casa semiamoblada y equipada</h3>
+      <span class="precio">US$550,000</span>
+      <span class="dato">345&nbsp;m² de construcción en terreno de 361&nbsp;m² · 4&nbsp;recámaras · 4.5&nbsp;baños + cuarto y baño de servicio · 3&nbsp;estacionamientos</span>
+      <span class="limite">Visitas a partir del 1 de diciembre.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/casa-costa-sur-village/" id="tortuga" data-op="venta" data-tipo="casa" data-zona="costa-sur" data-verificado="2026-12-04">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casa-costa-sur-village-828.webp 828w, /images/propiedades/casa-costa-sur-village.webp 1280w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casa-costa-sur-village.jpg" width="1280" height="720" alt="Sala, comedor y cocina abiertos de la casa modelo, en Costa Sur Village, Costa Sur" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · Costa Sur Village, Costa Sur</span>
+      <h3>Casa nueva con estudio y 94&nbsp;m² de terrazas</h3>
+      <span class="precio">US$359,766</span>
+      <span class="dato">292&nbsp;m² en 3 niveles, con terrazas · 3&nbsp;recámaras + estudio · 3.5&nbsp;baños + cuarto y baño de servicio · depósito · 2&nbsp;estacionamientos</span>
+      <span class="limite">La casa se entrega vacía, con horno y estufa instalados, unos 6 meses después de la firma. Foto de la casa modelo decorada.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="/moon-tower-coco-del-mar/" id="moontower" data-op="venta" data-tipo="apartamento" data-zona="coco-del-mar" data-verificado="2026-12-04">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/moon-tower-coco-del-mar-828.webp 828w, /images/propiedades/moon-tower-coco-del-mar.webp 1280w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/moon-tower-coco-del-mar.jpg" width="1280" height="720" alt="Sala y comedor del apartamento amoblado, en PH Moon Tower, Coco del Mar" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · PH Moon Tower, Coco del Mar</span>
+      <h3>Alquilado hasta agosto de 2027, con 2 estacionamientos</h3>
+      <span class="precio">US$244,800</span>
+      <span class="dato">120&nbsp;m² remodelados · 2&nbsp;recámaras · 2&nbsp;baños · balcón · amoblado · 2&nbsp;estacionamientos</span>
+      <span class="limite">Arrendado a una multinacional farmacéutica hasta agosto de 2027.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20H2O%2C%20Avenida%20Balboa%20%28web-prop-h2o%29." rel="noopener" id="h2o" data-op="venta" data-tipo="apartamento" data-zona="avenida-balboa" data-verificado="2026-11-21">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/h2o-cocina-comedor-660.webp 660w, /images/propiedades/h2o-cocina-comedor-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/h2o-cocina-comedor.jpg" width="1320" height="880" alt="Comedor y cocina abierta con isla, en un apartamento remodelado del PH H2O, Avenida Balboa" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · PH H2O, Avenida Balboa</span>
+      <h3>Remodelado y amoblado, con vista al mar</h3>
+      <span class="precio">US$235,000</span>
+      <span class="dato">101&nbsp;m² · 1&nbsp;recámara · 1.5&nbsp;baños · 1&nbsp;estacionamiento · piso alto</span>
+      <span class="limite">Con inquilina hasta el 15 de diciembre. Se vende amoblado, sin las obras de arte.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20Rivage%20Tower%2C%20Avenida%20Balboa%20%28web-prop-rivage%29." rel="noopener" id="rivage" data-op="venta" data-tipo="apartamento" data-zona="avenida-balboa" data-verificado="2026-11-25">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/rivage-tower-avenida-balboa-828.webp 828w, /images/propiedades/rivage-tower-avenida-balboa.webp 1448w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/rivage-tower-avenida-balboa.jpg" width="1448" height="1086" alt="Balcón con sillas y vista a la bahía y a la ciudad, en PH Rivage Tower, Avenida Balboa" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · PH Rivage Tower, Avenida Balboa</span>
+      <h3>Balcón con vista al mar</h3>
+      <span class="precio">US$355,000</span>
+      <span class="dato">150&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños · balcón · cocina con desayunador · 1&nbsp;estacionamiento</span>
+      <span class="limite">Se vende alquilado, en US$2,000 al mes.</span>
+          <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+<a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20Mandarin%20Bay%2C%20San%20Francisco%20%28web-prop-mandarinbay%29." rel="noopener" id="mandarinbay" data-op="venta" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/mandarin-bay-san-francisco-828.webp 828w, /images/propiedades/mandarin-bay-san-francisco.webp 1448w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/mandarin-bay-san-francisco.jpg" width="1448" height="1086" alt="Sala con ventanal de esquina y vista al mar, en PH Mandarin Bay, San Francisco" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En venta · PH Mandarin Bay, San Francisco</span>
+      <h3>Vista al mar, con contrato de alquiler hasta 2029</h3>
+      <span class="precio">US$390,000</span>
+      <span class="dato">205&nbsp;m² · 3&nbsp;recámaras, cada una con su baño · 3.5&nbsp;baños + cuarto y baño de servicio · sala de estar · 2&nbsp;estacionamientos · depósito</span>
+      <span class="limite">Se vende alquilado en US$2,000 al mes hasta octubre de 2029. Incluye línea blanca y aires; la mayoría de los muebles de la foto son del inquilino.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20Torre%20del%20Parque%2C%20Punta%20Paitilla%20%28web-prop-torredelparque%29." rel="noopener" id="torredelparque" data-op="venta" data-tipo="apartamento" data-zona="punta-paitilla" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/torre-del-parque-punta-paitilla-660.webp 660w, /images/propiedades/torre-del-parque-punta-paitilla-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/torre-del-parque-punta-paitilla.jpg" width="1320" height="880" alt="Terraza con vista a la bahía en PH Torre del Parque, Punta Paitilla" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En venta · PH Torre del Parque, Punta Paitilla</span>
+      <h3>Recién remodelado, con vista a las islas</h3>
+      <span class="precio">US$450,000</span>
+      <span class="dato">227&nbsp;m² · 3&nbsp;recámaras, cada una con su baño · cuarto de servicio · semiamoblado</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+  </div>
+</section>
+<section class="sec t-soft propiedades" id="venta-banco">
+  <div class="wrap sec-head">
+    <h2>Venta por banco</h2>
+  </div>
+  <div class="wrap sec-body g3">
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20en%20PH%20Torre%20Panorama%2C%20Coco%20del%20Mar%20%28web-prop-torrepanorama%29." rel="noopener" id="torrepanorama" data-op="venta" data-tipo="apartamento" data-zona="coco-del-mar" data-verificado="2026-11-09">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/torre-panorama-coco-del-mar-660.webp 660w, /images/propiedades/torre-panorama-coco-del-mar-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/torre-panorama-coco-del-mar.jpg" width="1320" height="880" alt="Sala con terraza y vista al mar en un piso alto del PH Torre Panorama, Coco del Mar, con acabados por terminar" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Torre Panorama, Coco del Mar</span>
+      <h3>Vista al mar, con acabados por terminar</h3>
+      <span class="precio">US$425,000</span>
+      <span class="dato">192&nbsp;m² · 3&nbsp;recámaras · 3.5&nbsp;baños · 2&nbsp;estacionamientos</span>
+      <span class="limite">Se vende en su estado actual, con acabados por terminar.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20la%20oficina%20en%20venta%20en%20PH%20Costa%20del%20Este%20Financial%20Park%20%28web-prop-financialpark%29." rel="noopener" id="financialpark" data-op="venta" data-tipo="oficina" data-zona="costa-del-este" data-verificado="2026-11-20">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/oficina-financial-park-costa-del-este-660.webp 660w, /images/propiedades/oficina-financial-park-costa-del-este-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/oficina-financial-park-costa-del-este.jpg" width="1320" height="880" alt="Ventanal de piso a techo con vista a Costa del Este, en una oficina del PH Costa del Este Financial Park" loading="lazy" decoding="async" style="object-position:50% 55%"></picture></span>
+      <span class="label">Venta por banco · Financial Park, Costa del Este</span>
+      <h3>Oficina con dos estacionamientos</h3>
+      <span class="precio">US$294,786</span>
+      <span class="dato">127&nbsp;m² · 1&nbsp;baño · 2&nbsp;estacionamientos</span>
+      <span class="limite">Precio según el catálogo del banco del 9 de noviembre.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20venta%20por%20banco%20en%20PH%20Terrazas%20del%20Rey%2C%20Condado%20del%20Rey%20%28web-prop-terrazasdelrey%29." rel="noopener" id="terrazasdelrey" data-op="venta" data-tipo="apartamento" data-zona="condado-del-rey" data-verificado="2026-11-09">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/terrazas-del-rey-condado-del-rey-660.webp 660w, /images/propiedades/terrazas-del-rey-condado-del-rey-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/terrazas-del-rey-condado-del-rey.jpg" width="1320" height="880" alt="Torre y área social con barbacoa y juegos infantiles del PH Terrazas del Rey, Condado del Rey" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Terrazas del Rey, Condado del Rey</span>
+      <h3>Apartamento en Condado del Rey; se reciben ofertas</h3>
+      <span class="precio">US$125,000</span>
+      <span class="dato">80&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños · 1&nbsp;estacionamiento</span>
+      <span class="limite">Se vende en su estado actual; se reciben ofertas.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20la%20casa%20en%20venta%20por%20banco%20en%20Las%20Cumbres%20%28web-prop-ubcumbres%29." rel="noopener" id="ubcumbres" data-op="venta" data-tipo="casa" data-zona="las-cumbres" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casa-las-cumbres-660.webp 660w, /images/propiedades/casa-las-cumbres-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casa-las-cumbres.jpg" width="1320" height="880" alt="Casa en venta por banco en Las Cumbres" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Casa en Las Cumbres</span>
+      <h3>Casa con anexo de oficina</h3>
+      <span class="precio">US$175,000</span>
+      <span class="dato">395&nbsp;m² · 3&nbsp;recámaras · 3&nbsp;baños · 2&nbsp;estacionamientos techados</span>
+      <span class="limite">Incluye anexo con recepción, dos oficinas y baño. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20de%20135%20m%C2%B2%20en%20venta%20por%20banco%20en%20PH%20Keops%20Tower%2C%20San%20Francisco%20%28web-prop-ubkeops300c%29." rel="noopener" id="ubkeops300c" data-op="venta" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/keops-tower-300c-san-francisco-660.webp 660w, /images/propiedades/keops-tower-300c-san-francisco-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/keops-tower-300c-san-francisco.jpg" width="1320" height="880" alt="Edificio PH Keops Tower, San Francisco" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Keops Tower, San Francisco</span>
+      <h3>Terraza-balcón, 2 estacionamientos y depósito</h3>
+      <span class="precio">US$230,500</span>
+      <span class="dato">135&nbsp;m² · 1&nbsp;recámara · 1&nbsp;baño · 2&nbsp;estacionamientos · depósito</span>
+      <span class="limite">Mantenimiento US$221.10. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20de%20118%20m%C2%B2%20en%20venta%20por%20banco%20en%20PH%20Keops%20Tower%2C%20San%20Francisco%20%28web-prop-ubkeops300a%29." rel="noopener" id="ubkeops300a" data-op="venta" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/keops-tower-300a-san-francisco-660.webp 660w, /images/propiedades/keops-tower-300a-san-francisco-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/keops-tower-300a-san-francisco.jpg" width="1320" height="880" alt="Sala-comedor de un apartamento en PH Keops Tower, San Francisco" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Keops Tower, San Francisco</span>
+      <h3>Terraza-balcón</h3>
+      <span class="precio">US$216,000</span>
+      <span class="dato">118&nbsp;m² · 1&nbsp;recámara · 1&nbsp;baño · 1&nbsp;estacionamiento</span>
+      <span class="limite">Mantenimiento US$194.70. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20penthouse%20A%20en%20obra%20gris%20de%20Downtown%20Panam%C3%A1%2055%20Street%2C%20Obarrio%20%28web-prop-ubdowntown55a%29." rel="noopener" id="ubdowntown55a" data-op="venta" data-tipo="apartamento" data-zona="obarrio" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/downtown-55-ph-a-obarrio-660.webp 660w, /images/propiedades/downtown-55-ph-a-obarrio-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/downtown-55-ph-a-obarrio.jpg" width="1320" height="880" alt="Penthouse en obra gris en Downtown Panamá 55 Street, Obarrio" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Downtown Panamá 55 Street, Obarrio</span>
+      <h3>Penthouse A en obra gris, con elevador de ingreso directo</h3>
+      <span class="precio">US$475,000</span>
+      <span class="dato">180&nbsp;m² · obra gris · elevador de ingreso directo · 2&nbsp;estacionamientos</span>
+      <span class="limite">Se entrega en obra gris. Mantenimiento US$450.50.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20penthouse%20B%20en%20obra%20gris%20de%20Downtown%20Panam%C3%A1%2055%20Street%2C%20Obarrio%20%28web-prop-ubdowntown55b%29." rel="noopener" id="ubdowntown55b" data-op="venta" data-tipo="apartamento" data-zona="obarrio" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/downtown-55-ph-b-obarrio-660.webp 660w, /images/propiedades/downtown-55-ph-b-obarrio-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/downtown-55-ph-b-obarrio.jpg" width="1320" height="880" alt="Penthouse en obra gris en Downtown Panamá 55 Street, Obarrio" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Downtown Panamá 55 Street, Obarrio</span>
+      <h3>Penthouse B en obra gris, con elevador de ingreso directo</h3>
+      <span class="precio">US$475,000</span>
+      <span class="dato">180&nbsp;m² · obra gris · elevador de ingreso directo · 2&nbsp;estacionamientos</span>
+      <span class="limite">Se entrega en obra gris. Mantenimiento US$450.50.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20de%20339%20m%C2%B2%20en%20venta%20por%20banco%20en%20PH%20Albatross%2C%20Santa%20Mar%C3%ADa%20%28web-prop-ubalbatross%29." rel="noopener" id="ubalbatross" data-op="venta" data-tipo="apartamento" data-zona="santa-maria" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/albatross-12b-santa-maria-660.webp 660w, /images/propiedades/albatross-12b-santa-maria-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/albatross-12b-santa-maria.jpg" width="1320" height="880" alt="Sala de un apartamento en PH Albatross, Santa María" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Albatross, Santa María</span>
+      <h3>Den y balcón</h3>
+      <span class="precio">US$950,000</span>
+      <span class="dato">339&nbsp;m² · 3&nbsp;recámaras con baño · baño de visitas · den · 3&nbsp;estacionamientos</span>
+      <span class="limite">Aire acondicionado central. Mantenimiento US$828.85.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20de%20306%20m%C2%B2%20en%20venta%20por%20banco%20en%20PH%20Pacific%20Point%2C%20San%20Francisco%20%28web-prop-ubpacificpoint%29." rel="noopener" id="ubpacificpoint" data-op="venta" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/pacific-point-20a-san-francisco-660.webp 660w, /images/propiedades/pacific-point-20a-san-francisco-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/pacific-point-20a-san-francisco.jpg" width="1320" height="880" alt="Sala de un apartamento en PH Pacific Point, San Francisco" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Pacific Point, San Francisco</span>
+      <h3>Sala familiar y cuarto de servicio</h3>
+      <span class="precio">US$750,000</span>
+      <span class="dato">306&nbsp;m² · 3&nbsp;recámaras con baño · baño de visitas + cuarto y baño de servicio · 2&nbsp;estacionamientos · depósito</span>
+      <span class="limite">Mantenimiento US$647.68. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20de%204%20rec%C3%A1maras%20en%20venta%20por%20banco%20en%20PH%20Miramar%20I%2C%20Farall%C3%B3n%20%28web-prop-ubmiramar%29." rel="noopener" id="ubmiramar" data-op="venta" data-tipo="apartamento" data-zona="farallon" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/miramar-farallon-660.webp 660w, /images/propiedades/miramar-farallon-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/miramar-farallon.jpg" width="1320" height="880" alt="Edificio PH Miramar I en Farallón" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH Miramar I, Farallón</span>
+      <h3>Balcón con vista al mar</h3>
+      <span class="precio">US$460,000</span>
+      <span class="dato">233&nbsp;m² · 4&nbsp;recámaras con baño · medio baño de visitas · 2&nbsp;estacionamientos · depósito</span>
+      <span class="limite">Piscina, barbacoa y área de juegos. Mantenimiento US$419.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20la%20casa%20de%20playa%20en%20venta%20por%20banco%20en%20Punta%20Roca%2C%20San%20Carlos%20%28web-prop-ubpuntarocacasa%29." rel="noopener" id="ubpuntarocacasa" data-op="venta" data-tipo="casa" data-zona="san-carlos" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casa-playa-punta-roca-san-carlos-660.webp 660w, /images/propiedades/casa-playa-punta-roca-san-carlos-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casa-playa-punta-roca-san-carlos.jpg" width="1320" height="880" alt="Piscina de la casa de playa en Punta Roca, San Carlos" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Casa de playa en Punta Roca, San Carlos</span>
+      <h3>Frente al mar</h3>
+      <span class="precio">US$1,751,500</span>
+      <span class="dato">3,462&nbsp;m² de terreno · 1,450&nbsp;m² cerrados · 4&nbsp;recámaras · 4&nbsp;baños · 6&nbsp;estacionamientos</span>
+      <span class="limite">Acceso directo a la playa, piscina, jacuzzi y casa de visitas. Comunidad cercada.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20terreno%20con%20dos%20casas%20en%20venta%20por%20banco%20en%20Punta%20Roca%2C%20San%20Carlos%20%28web-prop-ubpuntarocacasas%29." rel="noopener" id="ubpuntarocacasas" data-op="venta" data-tipo="casa" data-zona="san-carlos" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/casas-punta-roca-san-carlos-660.webp 660w, /images/propiedades/casas-punta-roca-san-carlos-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/casas-punta-roca-san-carlos.jpg" width="1320" height="880" alt="Terreno con casas en Punta Roca, San Carlos" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Punta Roca, San Carlos</span>
+      <h3>Terreno con dos casas pequeñas</h3>
+      <span class="precio">US$276,738</span>
+      <span class="dato">1,052&nbsp;m² de terreno · 2&nbsp;casas, cada una con terraza, recámara y baño · 2&nbsp;estacionamientos</span>
+      <span class="limite">Comunidad cercada. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20terreno%20de%206%2C875%20m%C2%B2%20en%20venta%20por%20banco%20en%20Punta%20Roca%2C%20San%20Carlos%20%28web-prop-ubpuntarocat1%29." rel="noopener" id="ubpuntarocat1" data-op="venta" data-tipo="terreno" data-zona="san-carlos" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/terreno-punta-roca-a-660.webp 660w, /images/propiedades/terreno-punta-roca-a-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/terreno-punta-roca-a.jpg" width="1320" height="880" alt="Terreno en Punta Roca, San Carlos" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Terreno en Punta Roca, San Carlos</span>
+      <h3>Terreno plano de 6,875&nbsp;m² en Punta Roca, San Carlos</h3>
+      <span class="precio">US$553,000</span>
+      <span class="dato">6,875&nbsp;m² · topografía plana · dentro del complejo</span>
+      <span class="limite">Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20terreno%20de%205%2C699%20m%C2%B2%20en%20venta%20por%20banco%20en%20Punta%20Roca%2C%20San%20Carlos%20%28web-prop-ubpuntarocat2%29." rel="noopener" id="ubpuntarocat2" data-op="venta" data-tipo="terreno" data-zona="san-carlos" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/terreno-punta-roca-b-660.webp 660w, /images/propiedades/terreno-punta-roca-b-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/terreno-punta-roca-b.jpg" width="1320" height="880" alt="Terreno en Punta Roca, San Carlos" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Terreno en Punta Roca, San Carlos</span>
+      <h3>Terreno plano de 5,699&nbsp;m² en Punta Roca, San Carlos</h3>
+      <span class="precio">US$427,417.50</span>
+      <span class="dato">5,699&nbsp;m² · topografía plana · dentro del complejo</span>
+      <span class="limite">Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20lote%20de%201%2C896%20m%C2%B2%20en%20venta%20por%20banco%20en%20Coronado%20%28web-prop-ubcoronadolote%29." rel="noopener" id="ubcoronadolote" data-op="venta" data-tipo="terreno" data-zona="coronado" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/lote-coronado-paseo-de-las-cruces-660.webp 660w, /images/propiedades/lote-coronado-paseo-de-las-cruces-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/lote-coronado-paseo-de-las-cruces.jpg" width="1320" height="880" alt="Lote en Parcela El Golf, Coronado" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Lote en Coronado</span>
+      <h3>Lote en Parcela El Golf, Coronado</h3>
+      <span class="precio">US$200,000</span>
+      <span class="dato">1,896&nbsp;m² · Paseo de las Cruces, Parcela El Golf</span>
+      <span class="limite">Dentro del complejo residencial de Coronado. Se vende en su estado actual. En la foto se ocultaron los teléfonos del letrero.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20globo%20de%20terreno%20de%2012%2C907%20m%C2%B2%20en%20venta%20por%20banco%20en%20Ant%C3%B3n%20%28web-prop-ubanton%29." rel="noopener" id="ubanton" data-op="venta" data-tipo="terreno" data-zona="anton" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/terreno-anton-bijagual-660.webp 660w, /images/propiedades/terreno-anton-bijagual-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/terreno-anton-bijagual.jpg" width="1320" height="880" alt="Terreno en Bijagual, Antón" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · Terreno en Antón</span>
+      <h3>Globo de terreno en Bijagual, Antón</h3>
+      <span class="precio">US$232,330.50</span>
+      <span class="dato">12,907&nbsp;m² · topografía mayormente plana</span>
+      <span class="limite">Entre el Camino de El Porvenir y el Camino de La Loma. Se vende en su estado actual.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20las%20oficinas%20del%20piso%2025%20de%20PH%20SL%2055%2C%20Obarrio%20%28web-prop-ubsl55%29." rel="noopener" id="ubsl55" data-op="venta" data-tipo="oficina" data-zona="obarrio" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/oficinas-sl55-obarrio-660.webp 660w, /images/propiedades/oficinas-sl55-obarrio-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/oficinas-sl55-obarrio.jpg" width="1320" height="880" alt="Oficinas en PH SL 55, Obarrio" loading="lazy" decoding="async"></picture></span>
+      <span class="label">Venta por banco · PH SL 55, Obarrio</span>
+      <h3>Un piso completo de oficinas en Obarrio, también por módulo</h3>
+      <span class="precio">US$1,352,000</span>
+      <span class="dato">523&nbsp;m² en 4 módulos · 4&nbsp;baños · 8&nbsp;estacionamientos · también por módulo desde US$320,000</span>
+      <span class="limite">Recepción, sala de conferencias y sala de entrenamiento para 50 personas.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+  </div>
+</section>
+<section class="sec t-warm propiedades" id="alquiler-residencial">
+  <div class="wrap sec-head">
+    <h2>Alquiler residencial</h2>
+  </div>
+  <div class="wrap sec-body g3">
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20alquiler%20en%20PH%20St.%20Angelo%2C%20Coco%20del%20Mar%20%28web-prop-stangelo%29." rel="noopener" id="stangelo" data-op="alquiler" data-tipo="apartamento" data-zona="coco-del-mar" data-verificado="2026-11-19">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/st-angelo-coco-del-mar-660.webp 660w, /images/propiedades/st-angelo-coco-del-mar-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/st-angelo-coco-del-mar.jpg" width="1320" height="880" alt="Sala y comedor con ventanales, en PH St. Angelo, Coco del Mar" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En alquiler · PH St. Angelo</span>
+      <h3>Vista al mar en Coco del Mar</h3>
+      <span class="precio">US$2,200 al mes</span>
+      <span class="dato">175&nbsp;m² · 3&nbsp;recámaras · 2.5&nbsp;baños · 2&nbsp;estacionamientos</span>
+      <span class="limite">Contrato mínimo de un año.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20amoblado%20en%20alquiler%20en%20PH%20Coco%20Place%2C%20Coco%20del%20Mar%20%28web-prop-cocoplace%29." rel="noopener" id="cocoplace" data-op="alquiler" data-tipo="apartamento" data-zona="coco-del-mar" data-verificado="2026-11-19">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/coco-place-coco-del-mar-660.webp 660w, /images/propiedades/coco-place-coco-del-mar-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/coco-place-coco-del-mar.jpg" width="1320" height="880" alt="Apartamento amoblado en PH Coco Place, Coco del Mar" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En alquiler · PH Coco Place</span>
+      <h3>Apartamento amoblado en Coco del Mar</h3>
+      <span class="precio">US$1,850 al mes</span>
+      <span class="dato">80&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños · 1&nbsp;estacionamiento · amoblado</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20amoblado%20en%20alquiler%20en%20PH%20Mar%20Abierto%2C%20Marbella%20%28web-prop-marabierto%29." rel="noopener" id="marabierto" data-op="alquiler" data-tipo="apartamento" data-zona="bella-vista" data-verificado="2026-11-22">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/mar-abierto-marbella-660.webp 660w, /images/propiedades/mar-abierto-marbella-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/mar-abierto-marbella.jpg" width="1320" height="880" alt="Sala con pisos de mármol y ventanales al mar, en PH Mar Abierto, Marbella" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En alquiler · PH Mar Abierto</span>
+      <h3>Amoblado, con vista al mar en Marbella; disponible ya</h3>
+      <span class="precio">US$3,500 al mes</span>
+      <span class="dato">265&nbsp;m² · 3&nbsp;recámaras · 3.5&nbsp;baños + cuarto y baño de servicio · 2&nbsp;estacionamientos · amoblado</span>
+      <span class="limite">Disponible de inmediato.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20alquiler%20en%20PH%20Isabella%20Towers%2C%20Carrasquilla%20%28web-prop-isabella%29." rel="noopener" id="isabella" data-op="alquiler" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-11-23">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/isabella-towers-carrasquilla-660.webp 660w, /images/propiedades/isabella-towers-carrasquilla-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/isabella-towers-carrasquilla.jpg" width="1320" height="880" alt="Sala y comedor del apartamento en PH Isabella Towers, Carrasquilla" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En alquiler · PH Isabella Towers, Carrasquilla</span>
+      <h3>A pasos del Parque Omar</h3>
+      <span class="precio">US$1,250 al mes</span>
+      <span class="dato">85&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños · balcón · 1&nbsp;estacionamiento · se aceptan mascotas</span>
+      <span class="limite">El edificio tiene acceso con llave al parque.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20alquiler%20en%20PH%20Park%20City%2C%20Obarrio%20%28web-prop-parkcity%29." rel="noopener" id="parkcity" data-op="alquiler" data-tipo="apartamento" data-zona="obarrio" data-verificado="2026-12-04">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/park-city-obarrio-828.webp 828w, /images/propiedades/park-city-obarrio.webp 1280w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/park-city-obarrio.jpg" width="1280" height="753" alt="Sala vacía con ventanales de piso a techo y vista a la ciudad, en PH Park City, Obarrio" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En alquiler · PH Park City, Obarrio</span>
+      <h3>2 recámaras y den, con vista a la ciudad</h3>
+      <span class="precio">US$1,400 al mes</span>
+      <span class="dato">110&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños + cuarto y baño de servicio · den · 1&nbsp;estacionamiento · piso medio · se aceptan mascotas</span>
+      <span class="limite">Disponible ya. Se entrega vacío, con línea blanca.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20apartamento%20en%20alquiler%20en%20PH%20Montemar%2C%20San%20Francisco%20%28web-prop-montemar%29." rel="noopener" id="montemar" data-op="alquiler" data-tipo="apartamento" data-zona="san-francisco" data-verificado="2026-12-04">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/montemar-san-francisco-828.webp 828w, /images/propiedades/montemar-san-francisco.webp 941w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/montemar-san-francisco.jpg" width="941" height="627" alt="Sala con balcón y vista a la ciudad, en PH Montemar, San Francisco" loading="lazy" decoding="async" style="object-position:50% 50%"></picture></span>
+      <span class="label">En alquiler · PH Montemar, San Francisco</span>
+      <h3>Pet friendly, con línea blanca y balcón</h3>
+      <span class="precio">US$920 al mes</span>
+      <span class="dato">75&nbsp;m² · 2&nbsp;recámaras · 2&nbsp;baños · balcón · 1&nbsp;estacionamiento techado · depósito · piso alto · se acepta un perro o un gato</span>
+      <span class="limite">Disponible desde el 15 de diciembre. Se entrega con línea blanca.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+  </div>
+</section>
+<section class="sec t-soft propiedades" id="alquiler-comercial">
+  <div class="wrap sec-head">
+    <h2>Alquiler comercial</h2>
+  </div>
+  <div class="wrap sec-body g3">
+    <a class="card" href="/peatonal68/" id="peatonal" data-op="alquiler" data-tipo="local" data-zona="san-francisco" data-verificado="2026-11-20">
+      <span class="ph ph--32" style="background:#454039"><picture>
+        <source srcset="/images/plaza-noche-32-660.webp 660w, /images/plaza-noche-32-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp">
+        <img src="/images/plaza-noche.jpg" width="1600" height="1000" alt="Plaza La Peatonal 68 de noche, con el rótulo encendido y los restaurantes de planta baja en operación" loading="lazy" decoding="async">
+      </picture></span>
+      <span class="label">En alquiler · Con exclusividad · San Francisco</span>
+      <h3>Locales en Plaza La Peatonal 68</h3>
+      <span class="precio">Desde US$1,800 al mes</span>
+      <span class="dato">Tres locales de 100&nbsp;a 102&nbsp;m²: dos en el segundo piso y uno en planta baja. Un estacionamiento por contrato.</span>
+      <span class="limite">Mantenimiento e ITBMS aparte.</span>
+      <span class="card-cta">Ver detalles <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="card" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20soy%20____.%20Me%20interesa%20el%20local%20para%20restaurante%20en%20alquiler%20en%20Plaza%20Corner%2068%2C%20San%20Francisco%20%28web-prop-corner68%29." rel="noopener" id="corner68" data-op="alquiler" data-tipo="local" data-zona="san-francisco" data-verificado="2026-11-21">
+      <span class="ph ph--32" style="background:#999F9F"><picture><source srcset="/images/propiedades/corner-68-local-restaurante-660.webp 660w, /images/propiedades/corner-68-local-restaurante-1320.webp 1320w" sizes="(max-width:860px) 100vw, 380px" type="image/webp"><img src="/images/propiedades/corner-68-local-restaurante.jpg" width="1320" height="880" alt="Local de doble altura con cocina y mezanine en Plaza Corner 68, San Francisco" loading="lazy" decoding="async"></picture></span>
+      <span class="label">En alquiler · Plaza Corner 68, San Francisco</span>
+      <h3>Local pensado para restaurante</h3>
+      <span class="precio">US$3,100 al mes</span>
+      <span class="dato">117&nbsp;m² · línea de gas y extracción instaladas · mezanine · baño</span>
+      <span class="limite">Según la ficha del propietario. Más mantenimiento de US$234 e ITBMS.</span>
+      <span class="card-cta card-cta--wa"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</span>
+    </a>
+  </div>
+</section>
+
+<section class="sec t-soft" id="otra">
+  <div class="wrap"><div class="prop-mas">
+    <div><h2 class="pm-t otra-t">¿Encontraste una propiedad en otro sitio?</h2><p>Envíame el enlace. Puedo ayudarte a evaluar esa opción, aunque la represente otro corredor.</p></div>
+    <a class="btn btn--primary" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20vi%20esta%20propiedad%20y%20quiero%20verla%20con%20alguien%20de%20mi%20lado%20%28web-prop-enlace%29%3A%20" rel="noopener" data-ev="wa-prop-enlace">Enviar enlace <span aria-hidden="true">→</span></a>
+  </div></div>
+</section>
+
+<section class="sec t-soft" id="que-buscas">
+  <div class="wrap sec-head">
+    <p class="idx">Qué buscas</p>
+    <h2>¿Qué buscas?</h2>
+  </div>
+  <div class="wrap sec-body">
+    <nav class="perfiles" aria-label="¿Qué buscas?"><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20busco%20comprar%20en%20la%20ciudad.%20Te%20cuento%20zona%20y%20presupuesto%20%28web-prop-compra%29." rel="noopener">Compro apartamento o casa</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20busco%20alquiler.%20Te%20digo%20fecha%20de%20entrada%20y%20presupuesto%20%28web-prop-alquiler%29." rel="noopener">Busco alquiler</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20quiero%20alquilar%20mi%20propiedad%20%28web-prop-arrendar%29." rel="noopener">Quiero alquilar mi propiedad</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20quiero%20vender%20mi%20propiedad%20%28web-prop-vender%29." rel="noopener">Quiero vender</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20busco%20un%20local%20u%20oficina%20para%20mi%20negocio%20%28web-prop-comercial%29." rel="noopener">Local u oficina para mi negocio</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20tengo%20un%20terreno%20%28web-prop-terreno%29." rel="noopener">Tengo un terreno</a></nav>
+    <p class="plain empresas"><a class="btn btn--ghost" href="/que-hago/#comercial">Bancos, promotoras y empresas →</a></p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <p class="idx" id="contacto">Conversemos</p>
+    <h2>¿Qué decisión tienes entre manos?</h2>
+    <p class="lead">Comprar, vender, alquilar o esperar. Dime cuál es y en qué zona, y reviso el mercado antes de recomendarte nada.</p>
+    <div class="actions">
+      <a class="btn btn--light" href="https://wa.me/50766758127?text=Hola%20Dario%2C%20vi%20tus%20propiedades%20y%20quisiera%20hablar%20contigo%20%28web-prop%29." rel="noopener">Conversemos</a>
+      <a class="btn btn--onnavy" href="mailto:info@spotonerealty.com">Escribir por correo →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sf">
+  <div class="wrap">
+    <div class="sf-cols g4">
+      <nav aria-label="Qué hago"><p class="idx">Qué hago</p><a href="/que-hago/">Las cuatro formas</a><a href="/que-hago/#metodo">Cómo trabajo</a><a href="/criterio/">Criterio</a></nav><nav aria-label="Propiedades"><p class="idx">Propiedades</p><a href="/the-colonial-santa-maria/">Apartamento en The Colonial</a><a href="/peatonal68/">Plaza La Peatonal 68</a><a href="/coronado-las-fincas/">Casa en Coronado</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20quiero%20vender%20o%20alquilar%20mi%20propiedad%20%28web-pie%29." rel="noopener">Tengo una propiedad para vender o alquilar</a></nav><nav aria-label="Relocation"><p class="idx">Relocation</p><a href="/relocation/">Mudarte a Panamá</a></nav><nav aria-label="Contacto"><p class="idx">Contacto</p><a href="/contacto/">Conversemos</a><a href="https://wa.me/50766758127?text=Hola%20Dario%2C%20vi%20tu%20p%C3%A1gina%20y%20quisiera%20hablar%20contigo%20%28web-pie%29" rel="noopener">WhatsApp <span class="nw">+507 6675-8127</span></a><a href="mailto:info@spotonerealty.com">info@spotonerealty.com</a><a href="https://instagram.com/spotonerealty" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/dario-jhangimal-14449751/" rel="noopener">LinkedIn</a></nav>
+    </div>
+    <p class="sf-sign">Dario Jhangimal · Corredor de bienes raíces · <span class="nw">PN-1240</span></p>
+    <div class="sf-bottom">
+      <span>© 2026 SpotOne Realty · Panamá · <a href="/corredores/">¿Eres corredor?</a></span>
+      <span class="sf-lang"><a href="/propiedades/" lang="es">ES</a> · <a href="/properties/" lang="en">EN</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+// Se vuelve a anclar cuando las fuentes estan listas. Al llegar con #ancla
+// desde otra pagina el navegador salta ANTES del intercambio de tipografia, y
+// el titular del modulo 01 pasa de dos renglones con la fuente de respaldo a
+// uno con Newsreader: 60 px menos por encima del destino, que es justo lo que
+// desplazaba el aterrizaje. Sin hash no hace nada.
+(function(){
+  if(!location.hash || !document.fonts || !document.fonts.ready) return;
+  var id = decodeURIComponent(location.hash.slice(1));
+  document.fonts.ready.then(function(){
+    var e = document.getElementById(id);
+    if(!e) return;
+    var m = parseFloat(getComputedStyle(e).scrollMarginTop) || 0;
+    var y = e.getBoundingClientRect().top + window.scrollY - m;
+    if(Math.abs(y - window.scrollY) > 2) window.scrollTo(0, y);
+  });
+})();
+// La barra pasa a marfil al desplazarse; el menú de móvil abre y cierra.
+(function(){
+  var h=document.querySelector('.site-header');
+  function s(){ if(h) h.classList.toggle('scrolled', window.scrollY>24); }
+  s(); addEventListener('scroll', s, {passive:true});
+  var m=document.getElementById('mobileMenu'),
+      o=document.getElementById('menuOpen'),
+      c=document.getElementById('menuClose');
+  function abrir(v){ if(!m) return; m.hidden=!v; if(o) o.setAttribute('aria-expanded', v?'true':'false');
+    document.documentElement.style.overflow = v?'hidden':''; }
+  if(o) o.addEventListener('click', function(){ abrir(true); });
+  if(c) c.addEventListener('click', function(){ abrir(false); });
+  if(m) m.addEventListener('click', function(e){ if(e.target.tagName==='A') abrir(false); });
+  addEventListener('keydown', function(e){ if(e.key==='Escape') abrir(false); });
+})();
+</script>
+<script>
+// Filtros de /propiedades/ (22-nov, versión simple): Operación siempre a la vista; «Filtrar» abre un panel con
+// Tipo y Zona (desde las tarjetas, solo opciones con resultados). Cambiar la operación reinicia Tipo y Zona.
+// Sin conteos por opción. Estado en la URL (?op=&tipo=&zona=).
+(function(){
+  var bar=document.getElementById('filtros'); if(!bar) return;
+  var sec=document.getElementById('filtros-sec'); if(sec) sec.hidden=false;
+  var cards=[].slice.call(document.querySelectorAll('.propiedades .card[data-op]'));
+  var n=document.getElementById('filtros-n'), vac=document.getElementById('filtros-vacio');
+  var det=bar.querySelector('details.mas'), sum=det.querySelector('summary');
+  var K=['op','tipo','zona','precio','rec','banco'], ADIC=['tipo','zona','precio','rec'], RES=['apartamento','casa'], st={op:'',tipo:'',zona:'',precio:'',rec:'',banco:''};
+  cards.forEach(function(a){ var p=a.querySelector('.precio'); var m=p&&p.textContent.replace(/,/g,'').match(/(\d{3,})/); a.dataset.precio=m?m[1]:'';
+    var r=a.textContent.match(/(\d+)[\s\u00a0-]*(rec[aá]maras?|bedrooms?)/i); a.dataset.rec=r?r[1]:''; var lb=a.querySelector('.label'); a.dataset.banco=(lb&&/venta por banco|bank sale/i.test(lb.textContent))?'1':''; });
+  try{var q=new URLSearchParams(location.search);K.forEach(function(k){st[k]=q.get(k)||'';});}catch(e){} if(st.banco) st.op='venta';
+  var sel={}, maestro={};
+  [].forEach.call(bar.querySelectorAll('select[data-k]'),function(s){
+    sel[s.dataset.k]=s; maestro[s.dataset.k]=[].map.call(s.options,function(o){return {v:o.value,t:o.textContent,op:o.dataset.op||''};});
+  });
+  function ok(a,k,v){ if(!v) return true; if(k==='precio'){var x=+a.dataset.precio; return !!x&&x<=+v;} if(k==='rec') return (+a.dataset.rec||0)>=+v; if(k==='banco') return a.dataset.banco==='1'; return a.dataset[k]===v; }
+  function pasa(a,salvo){return K.every(function(k){return k===salvo||ok(a,k,st[k]);});}
+  function nombre(k,v){var o=maestro[k].filter(function(x){return x.v===v;})[0]; return o?o.t:v;}
+  function pinta(){
+    if(RES.indexOf(st.tipo)<0) st.rec='';
+    if(st.precio){var mp=maestro.precio.filter(function(x){return x.v===st.precio;})[0]; if(!mp||mp.op!==st.op) st.precio='';}
+    var c=0;
+    cards.forEach(function(a){var y=pasa(a); a.hidden=!y; if(y) c++;});
+    [].forEach.call(document.querySelectorAll('section.propiedades'),function(s){s.hidden=!s.querySelector('.card[data-op]:not([hidden])');});
+    [].forEach.call(bar.querySelectorAll('.f-op button[data-k]'),function(b){b.setAttribute('aria-pressed',st.op===b.dataset.v?'true':'false');});
+    ADIC.forEach(function(k){
+      var s=sel[k]; s.innerHTML='';
+      maestro[k].forEach(function(o){
+        if(o.op&&o.op!==st.op) return;
+        if(o.v&&o.v!==st[k]&&!cards.some(function(a){return pasa(a,k)&&ok(a,k,o.v);})) return;
+        var op=document.createElement('option'); op.value=o.v; op.textContent=o.t; s.appendChild(op);
+      });
+      s.value=st[k];
+      var vis=k==='precio'?!!st.op:k==='rec'?RES.indexOf(st.tipo)>-1:true; if(s.options.length<2&&!st[k]) vis=false; s.closest('.campo').hidden=!vis;
+    });
+    var h=document.querySelector('#venta .sec-head'); if(h) h.hidden=(st.op==='venta');
+    var fb=bar.querySelector('.f-banco'); if(fb) fb.setAttribute('aria-pressed',st.banco?'true':'false');
+    var act=ADIC.filter(function(k){return st[k];});
+    sum.firstChild.nodeValue=sum.dataset.base+(act.length?' ('+act.length+')':'');
+    bar.querySelector('.mas-pie .limpiar').hidden=!act.length;
+    n.textContent=c+' '+(c===1?n.dataset.uno:n.dataset.varios)+(st.banco?' · Venta por banco':'')+act.map(function(k){return ' · '+nombre(k,st[k]);}).join('');
+    if(act.length||st.banco){var qa=document.createElement('button'); qa.type='button'; qa.className='quitar'; qa.textContent='Limpiar'; qa.addEventListener('click',limpia); n.appendChild(qa);}
+    vac.hidden=c>0;
+    try{var u=new URLSearchParams();K.forEach(function(k){if(st[k])u.set(k,st[k]);});
+      var qs=u.toString();history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash);}catch(e){}
+  }
+  function limpia(){st.tipo='';st.zona='';st.precio='';st.rec='';st.banco=''; pinta();}
+  function cierra(ir){ det.open=false; if(ir) n.scrollIntoView({behavior:'smooth',block:'start'}); }
+  det.addEventListener('toggle',function(){ document.documentElement.classList.toggle('filtros-abiertos',det.open); if(det.open){var s0=bar.querySelector('select'); if(s0) s0.focus();} else sum.focus(); });
+  bar.querySelector('.mas-x').addEventListener('click',function(){cierra(false);});
+  bar.querySelector('.mas-fondo').addEventListener('click',function(){cierra(false);});
+  bar.querySelector('.ver-res').addEventListener('click',function(){cierra(true);});
+  bar.querySelector('.mas-pie .limpiar').addEventListener('click',limpia);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&det.open) cierra(false); });
+  bar.addEventListener('change',function(e){ var s=e.target; if(!s.dataset||!s.dataset.k) return; st[s.dataset.k]=s.value; pinta();
+    if(window.gtag) try{gtag('event','filtro_propiedades',{filtro:s.dataset.k,valor:s.value||'todo'});}catch(x){} });
+  bar.querySelector('.f-op').addEventListener('click',function(e){ var b=e.target.closest('button[data-k]'); if(!b) return; st.op=b.dataset.v; st.tipo=''; st.zona=''; st.precio=''; st.rec=''; if(st.op!=='venta') st.banco=''; pinta();
+    if(window.gtag) try{gtag('event','filtro_propiedades',{filtro:'op',valor:b.dataset.v||'todo'});}catch(x){} });
+  var fbb=bar.querySelector('.f-banco'); if(fbb) fbb.addEventListener('click',function(){ st.banco=st.banco?'':'1'; if(st.banco) st.op='venta'; pinta();
+    if(window.gtag) try{gtag('event','filtro_propiedades',{filtro:'banco',valor:st.banco?'si':'no'});}catch(x){} });
+  pinta();
+})();
+</script>
+
+
+<script>
+// 24-nov · carga por partes y conteo del filtro de banco. Sin filtros: 6 tarjetas por sección en móvil, 9 en escritorio,
+// y «Ver N más · quedan M», también con filtros (ChatGPT/Darío 24-nov). Un enlace a /propiedades/#id abre su sección completa.
+(function(){
+  var EN=document.documentElement.lang.indexOf('en')===0, mq=matchMedia('(max-width:860px)'), abiertas={};
+  var secs=[].slice.call(document.querySelectorAll('section.propiedades'));
+  function filtrado(){ try{return new URLSearchParams(location.search).toString()!=='';}catch(e){return false;} }
+  function corta(){
+    var lim=mq.matches?6:9, f=false;
+    secs.forEach(function(s){
+      var vis=[].slice.call(s.querySelectorAll('.card[data-op]')).filter(function(a){return !a.hidden;});
+      var tope=lim+(abiertas[s.id]||0), todo=f||abiertas[s.id]===Infinity||vis.length<=tope+2;
+      vis.forEach(function(a,i){a.classList.toggle('mas-oculta',!todo&&i>=tope);});
+      [].forEach.call(s.querySelectorAll('.card.mas-oculta'),function(a){ if(a.hidden) a.classList.remove('mas-oculta'); });
+      var w=s.querySelector('.ver-mas-w'); if(w) w.remove();
+      if(todo) return;
+      var quedan=vis.length-tope, n=Math.min(lim,quedan);
+      w=document.createElement('div'); w.className='wrap ver-mas-w';
+      var b=document.createElement('button'); b.type='button'; b.className='btn btn--ghost';
+      b.textContent=EN?('Show '+n+' more · '+quedan+' left'):('Ver '+n+' más · quedan '+quedan);
+      b.addEventListener('click',function(){ var prim=vis[tope]; abiertas[s.id]=(abiertas[s.id]||0)+lim; corta(); if(prim){var l=prim.querySelector('a,[href]')||prim; try{prim.focus({preventScroll:true});}catch(e){} }
+        if(window.gtag) try{gtag('event','ver_mas_propiedades',{seccion:s.id});}catch(x){} });
+      w.appendChild(b); s.appendChild(w);
+    });
+  }
+  function ancla(){
+    var id=location.hash.slice(1); if(!id) return; var a=document.getElementById(id); if(!a||!a.classList.contains('card')) return;
+    var s=a.closest('section.propiedades'); if(s&&a.classList.contains('mas-oculta')){ abiertas[s.id]=Infinity; corta(); a.scrollIntoView(); }
+  }
+  function conteo(){
+    var b=document.querySelector('.f-banco'); if(!b) return; var c=b.querySelector('.fcount');
+    if(!c){c=document.createElement('span'); c.className='fcount'; b.appendChild(c);}
+    c.textContent='('+document.querySelectorAll('.propiedades .card[data-banco="1"]').length+')';
+  }
+  new MutationObserver(function(){ corta(); }).observe(document.getElementById('filtros-n')||document.body,{childList:true,characterData:true,subtree:true});
+  if(mq.addEventListener) mq.addEventListener('change',corta);
+  window.addEventListener('hashchange',ancla);
+  // Barra compacta en móvil: aparece cuando la barra completa sale de pantalla (ChatGPT/Darío 24-nov: no dos filas fijas).
+  var sec=document.getElementById('filtros-sec'), nn=document.getElementById('filtros-n');
+  if(sec&&nn&&window.IntersectionObserver){
+    var mini=document.createElement('div'); mini.className='filtros-mini'; mini.setAttribute('aria-hidden','true');
+    var t=document.createElement('span'), bt=document.createElement('button'); bt.type='button'; bt.tabIndex=-1; bt.textContent=EN?'Filters ↑':'Filtros ↑';
+    bt.addEventListener('click',function(){ sec.scrollIntoView({behavior:'smooth',block:'start'}); });
+    mini.appendChild(t); mini.appendChild(bt); document.body.appendChild(mini);
+    var txt=function(){ t.textContent=(nn.firstChild&&nn.firstChild.nodeValue||'').trim(); };
+    new MutationObserver(txt).observe(nn,{childList:true,characterData:true,subtree:true}); txt();
+    var fin=document.getElementById('otra');
+    var vis={bar:true,fin:false}, upd=function(){ mini.classList.toggle('ver',!vis.bar&&!vis.fin&&sec.getBoundingClientRect().top<0); };
+    new IntersectionObserver(function(e){vis.bar=e[0].isIntersecting;upd();},{rootMargin:'-64px 0px 0px 0px'}).observe(document.getElementById('filtros'));
+    if(fin) new IntersectionObserver(function(e){vis.fin=e[0].isIntersecting||e[0].boundingClientRect.top<0;upd();}).observe(fin);
+  }
+  conteo(); corta(); ancla();
+})();
+</script>
+
+<script>
+// 24-nov · retícula: marca la primera y la última tarjeta visible de cada fila (para las líneas), también tras filtrar o «Ver más».
+(function(){
+  function marca(){ [].forEach.call(document.querySelectorAll('section.propiedades .g3'),function(g){
+    g.classList.add('lineas-js'); var v=[].slice.call(g.querySelectorAll(':scope>.card')).filter(function(a){return a.offsetParent;});
+    var tops={}; v.forEach(function(a){var t=Math.round(a.getBoundingClientRect().top); (tops[t]=tops[t]||[]).push(a);});
+    v.forEach(function(a){a.classList.remove('ini-fila','fin-fila');});
+    Object.keys(tops).forEach(function(t){var f=tops[t]; f[0].classList.add('ini-fila'); f[f.length-1].classList.add('fin-fila');});
+  });}
+  var n=document.getElementById('filtros-n'); if(n) new MutationObserver(function(){requestAnimationFrame(marca);}).observe(n,{childList:true,characterData:true,subtree:true});
+  document.addEventListener('click',function(e){ if(e.target.closest('.ver-mas-w')) requestAnimationFrame(marca); });
+  window.addEventListener('resize',marca); marca();
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.spotonerealty.com/propiedades/#page", "url": "https://www.spotonerealty.com/propiedades/", "name": "Propiedades en venta y alquiler en Panamá | SpotOne Realty", "description": "Apartamentos y casas en venta y alquiler en Ciudad de Panamá (Santa María, Coco del Mar, San Francisco), casa de campo en Coronado y locales comerciales. Corredor PN-1240.", "inLanguage": "es-PA", "dateModified": "2026-12-04", "about": {"@id": "https://www.spotonerealty.com/#spotone"}, "breadcrumb": {"@id": "https://www.spotonerealty.com/propiedades/#breadcrumb"}, "mainEntity": {"@id": "https://www.spotonerealty.com/propiedades/#lista"}}, {"@type": "ItemList", "@id": "https://www.spotonerealty.com/propiedades/#lista", "dateModified": "2026-12-04", "numberOfItems": 41, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://www.spotonerealty.com/the-colonial-santa-maria/", "name": "PH The Colonial, Santa María · Para estrenar, en piso alto y con vista abierta", "item": {"@id": "https://www.spotonerealty.com/the-colonial-santa-maria/#listing"}}, {"@type": "ListItem", "position": 2, "url": "https://www.spotonerealty.com/the-reserve-santa-maria/", "name": "PH The Reserve, Santa María Golf · Frente al golf y al lago, con sala familiar", "item": {"@id": "https://www.spotonerealty.com/the-reserve-santa-maria/#listing"}}, {"@type": "ListItem", "position": 3, "url": "https://www.spotonerealty.com/coronado-las-fincas/", "name": "Casi una hectárea en Las Fincas, Coronado, con casa y piscina", "item": {"@id": "https://www.spotonerealty.com/coronado-las-fincas/#listing"}}, {"@type": "ListItem", "position": 4, "url": "https://www.spotonerealty.com/casa-playa-farallon/", "name": "Casa de playa en Farallón · 5 recámaras · 1,850 m² de terreno", "item": {"@id": "https://www.spotonerealty.com/casa-playa-farallon/#listing"}}, {"@type": "ListItem", "position": 5, "name": "Quintas Sol y Mar, Río Hato · A unos 140 m de la playa · dos fincas independientes", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#quintassolymar", "url": "https://www.spotonerealty.com/propiedades/#quintassolymar", "name": "Quintas Sol y Mar, Río Hato · A unos 140 m de la playa · dos fincas independientes", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 420000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "url": "https://www.spotonerealty.com/edificio-el-carmen/", "name": "Edificio mixto en El Carmen", "item": {"@id": "https://www.spotonerealty.com/edificio-el-carmen/#listing"}, "position": 6}, {"@type": "ListItem", "position": 7, "name": "PH St. Angelo · Vista al mar en Coco del Mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#stangelo", "url": "https://www.spotonerealty.com/propiedades/#stangelo", "name": "PH St. Angelo · Vista al mar en Coco del Mar", "dateModified": "2026-11-19", "offers": {"@type": "Offer", "price": 2200, "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 2200, "priceCurrency": "USD", "unitCode": "MON"}, "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 8, "name": "PH Coco Place · Apartamento amoblado en Coco del Mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#cocoplace", "url": "https://www.spotonerealty.com/propiedades/#cocoplace", "name": "PH Coco Place · Apartamento amoblado en Coco del Mar", "dateModified": "2026-11-19", "offers": {"@type": "Offer", "price": 1850, "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 1850, "priceCurrency": "USD", "unitCode": "MON"}, "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 9, "name": "PH Mar Abierto · Amoblado, con vista al mar en Marbella; disponible ya", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#marabierto", "url": "https://www.spotonerealty.com/propiedades/#marabierto", "name": "PH Mar Abierto · Amoblado, con vista al mar en Marbella; disponible ya", "dateModified": "2026-11-22", "offers": {"@type": "Offer", "price": 3500, "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 3500, "priceCurrency": "USD", "unitCode": "MON"}, "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 10, "url": "https://www.spotonerealty.com/peatonal68/", "name": "Locales en Plaza La Peatonal 68", "item": {"@id": "https://www.spotonerealty.com/peatonal68/#listing"}}, {"@type": "ListItem", "position": 11, "name": "PH Victory Sport, Coco del Mar · Terraza privada de 35 m²", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#victorysport", "url": "https://www.spotonerealty.com/propiedades/#victorysport", "name": "PH Victory Sport, Coco del Mar · Terraza privada de 35 m²", "dateModified": "2026-11-21", "offers": {"@type": "Offer", "price": 450000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 12, "name": "Casi 1,000 m² en Diablo · 3 recámaras en suite y doble altura", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#diablo", "url": "https://www.spotonerealty.com/casa-diablo/", "name": "Casi 1,000 m² en Diablo · 3 recámaras en suite y doble altura", "dateModified": "2026-11-14", "offers": {"@type": "Offer", "price": 550000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 13, "name": "El Doral, Costa Sur · Casa semiamoblada y equipada", "item": {"@id": "https://www.spotonerealty.com/casa-el-doral/#listing"}, "url": "https://www.spotonerealty.com/casa-el-doral/"}, {"@type": "ListItem", "position": 14, "name": "Financial Park, Costa del Este · Oficina con dos estacionamientos", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#financialpark", "url": "https://www.spotonerealty.com/propiedades/#financialpark", "name": "Financial Park, Costa del Este · Oficina con dos estacionamientos", "dateModified": "2026-11-20", "offers": {"@type": "Offer", "price": 294786, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 15, "name": "PH Terrazas del Rey, Condado del Rey · Apartamento en Condado del Rey; se reciben ofertas", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#terrazasdelrey", "url": "https://www.spotonerealty.com/propiedades/#terrazasdelrey", "name": "PH Terrazas del Rey, Condado del Rey · Apartamento en Condado del Rey; se reciben ofertas", "dateModified": "2026-11-09", "offers": {"@type": "Offer", "price": 125000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 16, "name": "Casa en Las Cumbres · Casa con anexo de oficina", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubcumbres", "url": "https://www.spotonerealty.com/propiedades/#ubcumbres", "name": "Casa en Las Cumbres · Casa con anexo de oficina", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 175000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 17, "name": "PH Keops Tower, San Francisco · Terraza-balcón, 2 estacionamientos y depósito", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubkeops300c", "url": "https://www.spotonerealty.com/propiedades/#ubkeops300c", "name": "PH Keops Tower, San Francisco · Terraza-balcón, 2 estacionamientos y depósito", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 230500, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 18, "name": "PH Keops Tower, San Francisco · Terraza-balcón", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubkeops300a", "url": "https://www.spotonerealty.com/propiedades/#ubkeops300a", "name": "PH Keops Tower, San Francisco · Terraza-balcón", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 216000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 19, "name": "PH Downtown Panamá 55 Street, Obarrio · Penthouse A en obra gris, con elevador de ingreso directo", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubdowntown55a", "url": "https://www.spotonerealty.com/propiedades/#ubdowntown55a", "name": "PH Downtown Panamá 55 Street, Obarrio · Penthouse A en obra gris, con elevador de ingreso directo", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 475000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 20, "name": "PH Downtown Panamá 55 Street, Obarrio · Penthouse B en obra gris, con elevador de ingreso directo", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubdowntown55b", "url": "https://www.spotonerealty.com/propiedades/#ubdowntown55b", "name": "PH Downtown Panamá 55 Street, Obarrio · Penthouse B en obra gris, con elevador de ingreso directo", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 475000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 21, "name": "PH Albatross, Santa María · Den y balcón", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubalbatross", "url": "https://www.spotonerealty.com/propiedades/#ubalbatross", "name": "PH Albatross, Santa María · Den y balcón", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 950000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 22, "name": "PH Pacific Point, San Francisco · Sala familiar y cuarto de servicio", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubpacificpoint", "url": "https://www.spotonerealty.com/propiedades/#ubpacificpoint", "name": "PH Pacific Point, San Francisco · Sala familiar y cuarto de servicio", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 750000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 23, "name": "PH Miramar I, Farallón · Balcón con vista al mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubmiramar", "url": "https://www.spotonerealty.com/propiedades/#ubmiramar", "name": "PH Miramar I, Farallón · Balcón con vista al mar", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 460000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 24, "name": "Casa de playa en Punta Roca, San Carlos · Frente al mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubpuntarocacasa", "url": "https://www.spotonerealty.com/propiedades/#ubpuntarocacasa", "name": "Casa de playa en Punta Roca, San Carlos · Frente al mar", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 1751500, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 25, "name": "Punta Roca, San Carlos · Terreno con dos casas pequeñas", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubpuntarocacasas", "url": "https://www.spotonerealty.com/propiedades/#ubpuntarocacasas", "name": "Punta Roca, San Carlos · Terreno con dos casas pequeñas", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 276738, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 26, "name": "Terreno plano de 6,875 m² en Punta Roca, San Carlos", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubpuntarocat1", "url": "https://www.spotonerealty.com/propiedades/#ubpuntarocat1", "name": "Terreno plano de 6,875 m² en Punta Roca, San Carlos", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 553000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 27, "name": "Terreno plano de 5,699 m² en Punta Roca, San Carlos", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubpuntarocat2", "url": "https://www.spotonerealty.com/propiedades/#ubpuntarocat2", "name": "Terreno plano de 5,699 m² en Punta Roca, San Carlos", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 427417.5, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 28, "name": "Lote en Coronado · Lote en Parcela El Golf, Coronado", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubcoronadolote", "url": "https://www.spotonerealty.com/propiedades/#ubcoronadolote", "name": "Lote en Coronado · Lote en Parcela El Golf, Coronado", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 200000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 29, "name": "Terreno en Antón · Globo de terreno en Bijagual, Antón", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubanton", "url": "https://www.spotonerealty.com/propiedades/#ubanton", "name": "Terreno en Antón · Globo de terreno en Bijagual, Antón", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 232330.5, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 30, "name": "PH SL 55, Obarrio · Un piso completo de oficinas en Obarrio, también por módulo", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#ubsl55", "url": "https://www.spotonerealty.com/propiedades/#ubsl55", "name": "PH SL 55, Obarrio · Un piso completo de oficinas en Obarrio, también por módulo", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 1352000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 31, "name": "PH Torre Panorama, Coco del Mar · Vista al mar, con acabados por terminar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#torrepanorama", "url": "https://www.spotonerealty.com/propiedades/#torrepanorama", "name": "PH Torre Panorama, Coco del Mar · Vista al mar, con acabados por terminar", "dateModified": "2026-11-09", "offers": {"@type": "Offer", "price": 425000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 32, "name": "PH H2O, Avenida Balboa · Remodelado y amoblado, con vista al mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#h2o", "url": "https://www.spotonerealty.com/propiedades/#h2o", "name": "PH H2O, Avenida Balboa · Remodelado y amoblado, con vista al mar", "dateModified": "2026-11-21", "offers": {"@type": "Offer", "price": 235000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 33, "name": "PH Rivage Tower, Avenida Balboa · Balcón con vista al mar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#rivage", "url": "https://www.spotonerealty.com/propiedades/#rivage", "name": "PH Rivage Tower, Avenida Balboa · Balcón con vista al mar", "dateModified": "2026-11-25", "offers": {"@type": "Offer", "price": 355000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 34, "name": "PH Mandarin Bay, San Francisco · Vista al mar, con contrato de alquiler hasta 2029", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#mandarinbay", "url": "https://www.spotonerealty.com/propiedades/#mandarinbay", "name": "PH Mandarin Bay, San Francisco · Vista al mar, con contrato de alquiler hasta 2029", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 390000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 35, "name": "PH Torre del Parque, Punta Paitilla · Recién remodelado, con vista a las islas", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#torredelparque", "url": "https://www.spotonerealty.com/propiedades/#torredelparque", "name": "PH Torre del Parque, Punta Paitilla · Recién remodelado, con vista a las islas", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 450000, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#Sell"}}}, {"@type": "ListItem", "position": 36, "name": "PH Isabella Towers, Carrasquilla · A pasos del Parque Omar", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#isabella", "url": "https://www.spotonerealty.com/propiedades/#isabella", "name": "PH Isabella Towers, Carrasquilla · A pasos del Parque Omar", "dateModified": "2026-11-23", "offers": {"@type": "Offer", "price": 1250, "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 1250, "priceCurrency": "USD", "unitCode": "MON"}, "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 37, "name": "Plaza Corner 68, San Francisco · Local pensado para restaurante", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#corner68", "url": "https://www.spotonerealty.com/propiedades/#corner68", "name": "Plaza Corner 68, San Francisco · Local pensado para restaurante", "dateModified": "2026-11-21", "offers": {"@type": "Offer", "price": 3100, "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 3100, "priceCurrency": "USD", "unitCode": "MON"}, "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 38, "name": "PH Park City, Obarrio · 2 recámaras y den, con vista a la ciudad", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#parkcity", "url": "https://www.spotonerealty.com/propiedades/#parkcity", "name": "PH Park City, Obarrio · 2 recámaras y den, con vista a la ciudad", "dateModified": "2026-12-04", "offers": {"@type": "Offer", "price": 1400, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}, {"@type": "ListItem", "position": 39, "name": "Costa Sur Village, Costa Sur · Casa nueva con estudio y 94 m² de terrazas", "item": {"@id": "https://www.spotonerealty.com/casa-costa-sur-village/#listing"}, "url": "https://www.spotonerealty.com/casa-costa-sur-village/"}, {"@type": "ListItem", "position": 40, "name": "PH Moon Tower, Coco del Mar · Alquilado hasta agosto de 2027, con 2 estacionamientos", "item": {"@id": "https://www.spotonerealty.com/moon-tower-coco-del-mar/#listing"}, "url": "https://www.spotonerealty.com/moon-tower-coco-del-mar/"}, {"@type": "ListItem", "position": 41, "name": "PH Montemar, San Francisco · Pet friendly, con línea blanca y balcón", "item": {"@type": "RealEstateListing", "@id": "https://www.spotonerealty.com/propiedades/#montemar", "url": "https://www.spotonerealty.com/propiedades/#montemar", "name": "PH Montemar, San Francisco · Pet friendly, con línea blanca y balcón", "dateModified": "2026-12-04", "offers": {"@type": "Offer", "price": 920, "priceCurrency": "USD", "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"}}}]}, {"@type": "BreadcrumbList", "@id": "https://www.spotonerealty.com/propiedades/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.spotonerealty.com/"}, {"@type": "ListItem", "position": 2, "name": "Propiedades", "item": "https://www.spotonerealty.com/propiedades/"}]}]}</script>
+</body>
+</html>
